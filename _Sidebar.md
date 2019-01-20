@@ -1,7 +1,7 @@
 # Overview
 [Home](https://github.com/denvash/Jesta/wiki)
 
-[User Manual](https://github.com/Technion236503/2019a-Jesta/wiki/User-Manual)
+[User Manual](https://github.com/denvash/Jesta/User-Manual)
 
 # Developer Manual
 [Introduction](https://github.com/Technion236503/2019a-Jesta/wiki/Introduction)
