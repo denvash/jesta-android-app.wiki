@@ -4,53 +4,53 @@
 [User Manual](https://github.com/denvash/Jesta/wiki/User-Manual)
 
 # Developer Manual
-[Introduction](https://github.com/Technion236503/2019a-Jesta/wiki/Introduction)
+[Introduction](https://github.com/denvash/Jesta/wiki/Introduction)
 
-[Firebase](https://github.com/Technion236503/2019a-Jesta/wiki/Firebase)
+[Firebase](https://github.com/denvash/Jesta/wiki/Firebase)
 
-[User Authentication](https://github.com/Technion236503/2019a-Jesta/wiki/User-Authentication)
+[User Authentication](https://github.com/denvash/Jesta/wiki/User-Authentication)
 
 ## GUI
 ### Activities
-[Main Activity](https://github.com/Technion236503/2019a-Jesta/wiki/Main-Activity)
+[Main Activity](https://github.com/denvash/Jesta/wiki/Main-Activity)
 
 ### Fragments
-[LoginCreateAccount Fragment](https://github.com/Technion236503/2019a-Jesta/wiki/LoginCreateAccount-Fragment)
+[LoginCreateAccount Fragment](https://github.com/denvash/Jesta/wiki/LoginCreateAccount-Fragment)
 
-[LoginEmail Fragment](https://github.com/Technion236503/2019a-Jesta/wiki/LoginEmail-Fragment)
+[LoginEmail Fragment](https://github.com/denvash/Jesta/wiki/LoginEmail-Fragment)
 
-[LoginPath Fragment](https://github.com/Technion236503/2019a-Jesta/wiki/LoginPath-Fragment)
+[LoginPath Fragment](https://github.com/denvash/Jesta/wiki/LoginPath-Fragment)
 
-[Settings Fragment](https://github.com/Technion236503/2019a-Jesta/wiki/Settings-Fragment)
+[Settings Fragment](https://github.com/denvash/Jesta/wiki/Settings-Fragment)
 
-[Status Fragment](https://github.com/Technion236503/2019a-Jesta/wiki/Status-Fragment)
+[Status Fragment](https://github.com/denvash/Jesta/wiki/Status-Fragment)
 
-[Chat Fragment](https://github.com/Technion236503/2019a-Jesta/wiki/Chat-Fragment)
+[Chat Fragment](https://github.com/denvash/Jesta/wiki/Chat-Fragment)
 
-[AskJesta Fragment](https://github.com/Technion236503/2019a-Jesta/wiki/AskJesta-Fragment)
+[AskJesta Fragment](https://github.com/denvash/Jesta/wiki/AskJesta-Fragment)
 
-[DoJesta Fragment](https://github.com/Technion236503/2019a-Jesta/wiki/DoJesta-Fragment)
+[DoJesta Fragment](https://github.com/denvash/Jesta/wiki/DoJesta-Fragment)
 
-[CardReview Fragment](https://github.com/Technion236503/2019a-Jesta/wiki/CardReview-Fragment)
+[CardReview Fragment](https://github.com/denvash/Jesta/wiki/CardReview-Fragment)
 
 ## Data Classes
-[User](https://github.com/Technion236503/2019a-Jesta/wiki/User)
+[User](https://github.com/denvash/Jesta/wiki/User)
 
-[Mission](https://github.com/Technion236503/2019a-Jesta/wiki/Mission)
+[Mission](https://github.com/denvash/Jesta/wiki/Mission)
 
-[Relation](https://github.com/Technion236503/2019a-Jesta/wiki/Relation)
+[Relation](https://github.com/denvash/Jesta/wiki/Relation)
 
-[Chat](https://github.com/Technion236503/2019a-Jesta/wiki/Chat)
+[Chat](https://github.com/denvash/Jesta/wiki/Chat)
 
 
 
 ## Utilities Classes
-[SysManager](https://github.com/Technion236503/2019a-Jesta/wiki/SysManager)
+[SysManager](https://github.com/denvash/Jesta/wiki/SysManager)
 
-[ChatManager](https://github.com/Technion236503/2019a-Jesta/wiki/ChatManager)
+[ChatManager](https://github.com/denvash/Jesta/wiki/ChatManager)
 
-[ImageReqService](https://github.com/Technion236503/2019a-Jesta/wiki/ImageReqService)
+[ImageReqService](https://github.com/denvash/Jesta/wiki/ImageReqService)
 
-[MessagingService](https://github.com/Technion236503/2019a-Jesta/wiki/MessagingService)
+[MessagingService](https://github.com/denvash/Jesta/wiki/MessagingService)
 
-[Adapters](https://github.com/Technion236503/2019a-Jesta/wiki/Adapters)
+[Adapters](https://github.com/denvash/Jesta/wiki/Adapters)
