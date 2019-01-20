@@ -1,5 +1,5 @@
 # Overview
-[Home](https://github.com/Technion236503/2019a-Jesta/wiki)
+[Home](https://github.com/denvash/Jesta/wiki)
 
 [User Manual](https://github.com/Technion236503/2019a-Jesta/wiki/User-Manual)
 
