@@ -13,7 +13,7 @@ Device: Smartphone
 API Level: 23+
 
 ## Key Features
-- High Performance (Fragments managing)
+- [High Performance](https://github.com/denvash/Jesta/wiki/Main-Activity) (Fragments managing)
 - Private chats
 - In-app notifications
 - Outer-app notifications
