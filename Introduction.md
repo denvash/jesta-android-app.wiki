@@ -13,7 +13,7 @@ Device: Smartphone
 API Level: 23+
 
 ## Key Features
-- High Performance (Frags managing)
+- High Performance (Fragments managing)
 - Private chats
 - In-app notifications
 - Outer-app notifications
