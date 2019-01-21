@@ -12,6 +12,17 @@ Device: Smartphone
 
 API Level: 23+
 
+## Key Features
+- High Performance (Frags managing)
+- Private chats
+- In-app notifications
+- Outer-app notifications
+- Live DB with auto and swipe refreshing
+- Caching
+- Image fetching
+- Image compressing
+- Redirection to URL,Photo Album and Mail.
+
 ## Project Managment
 This projects uses [Zen Hub](https://www.zenhub.com/) _Agile Project Managment_, download [chrome-extension](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd) and check **ZenHub tab**.
 
