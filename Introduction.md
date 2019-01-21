@@ -1,6 +1,6 @@
 # ![intro](https://user-images.githubusercontent.com/27515937/50385874-76af7b00-06e5-11e9-8522-32c7c17955a0.png)
 
-The purpose of this documentation is to provide information for other programmers how to install Jesta, and information about the application structure, flow, main methods, algorithms and DB arrangement. This guide helps programmers to get started with developing and contributing Jesta.
+The purpose of this documentation is to provide information for other programmers how to install Jesta, and information about the application structure, flow, main methods, algorithms and DB arrangement. This guide helps programmers to get started with developing and contributing to Jesta.
 
 Clone the project via git: `git clone https://github.com/Technion236503/2019a-Jesta.git`
 
